@@ -1,0 +1,24 @@
+{
+  "name": "ovie",
+  "version": "1.0.0",
+  "description": "the best package",
+  "keywords": [
+    "awesome",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "github.com/@ovie4louis"
+  },
+  "license": "MIT",
+  "author": "ovie-webpage",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
